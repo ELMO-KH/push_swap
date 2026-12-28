@@ -45,7 +45,7 @@ static void	sort_3(t_list **stack_a)
 
 static void	sort_two_arguments(t_list **stack, char **new_av)
 {
-	(sb(stack), write(1, "sb\n", 3));
+	(sa(stack), write(1, "sa\n", 3));
 	(ft_free(*stack), ft_free_filtered_input(new_av));
 	exit(0);
 }
