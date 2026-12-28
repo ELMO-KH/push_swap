@@ -67,6 +67,6 @@ int	is_empty_or_whitespace(char *str)
 
 void	error_msg(void)
 {
-	write(1, "Error\n", 6);
+	write(2, "Error\n", 6);
 	exit(1);
 }
